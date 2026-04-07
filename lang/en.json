@@ -1,0 +1,14 @@
+{
+  "_meta": {
+    "language": "English",
+    "code": "en",
+    "author": "MouseWheel Digital"
+  },
+  "app": {
+    "name": "MousePal",
+    "by": "by MouseWheel Digital"
+  },
+  "general": {
+    "version": "MousePal v1.0.0 \u2014 MouseWheel Digital"
+  }
+}
